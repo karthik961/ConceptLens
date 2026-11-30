@@ -14,9 +14,11 @@ Built for **CS 678** using a retrieval-augmented generation (RAG) pipeline. **It
 | Incorrect-answer agreement | 95.8% (23/24) | Category-level agreement |
 | Off-topic agreement | 70.8% (17/24) | Category-level agreement |
 | Abstentions | 4/96 | `cannot_assess` predictions |
-| **Fully supported citations** | **69.3% (52/75)** | **Preliminary AI-assisted review** of responses with citations; NOT an independently verified human metric |
+| **Fully supported citations** | **69.3% (52/75)** | AI-assisted, author-reviewed human evaluation; not independently rated |
 
 The project's aspirational assessment target was 85–90%; **it was not achieved**. The descriptive 95% Wilson interval for assessment agreement is 71.1%–86.9%; the examples are topic-clustered and not independently sampled real student submissions, so this interval does **not** establish real-world accuracy.
+
+The project author confirms that they personally reviewed all 96 saved final feedback outputs and their AI-proposed qualitative annotations, corrected ratings where necessary, and returned the reviewed material. This is **AI-assisted, single-reviewer human evaluation**, not an AI-only audit or a blinded independent evaluation. The archived scored CSV contains 96 factual-feedback ratings and 75 applicable citation-support ratings. The recorded counts are retained; a separately identifiable before/after correction log or independently verified revised scoring file is not available in the repository. See [human evaluation provenance](docs/HUMAN_EVALUATION.md).
 
 Read [the final evaluation and limitations](docs/FINAL_EVALUATION.md) and [the reproducibility guide](docs/REPRODUCIBILITY.md).
 
@@ -110,7 +112,7 @@ python -m py_compile app.py
 ## Research limitations
 
 1. **Assessment agreement is not human-verified grading accuracy.** The 96-case test uses project-authored, topic-clustered answers with author-reviewed gold labels. It is not a representative sample of real classroom responses.
-2. **Citation existence is not citation support.** The validator checks citation indices; it cannot determine whether the cited text entails the model's claims. The 69.3% figure is an AI-assisted, preliminary qualitative assessment.
+2. **Citation existence is not citation support.** The validator checks citation indices; it cannot determine whether the cited text entails the model's claims. The 69.3% figure is the archived citation-support result from an AI-assisted, author-reviewed qualitative evaluation. Single-reviewer and anchoring biases remain; there is no independent inter-rater agreement measure.
 3. **False positives and contradictions occur.** In one final case, an Ohm's-law response was labeled `correct` while the explanation contradicted that label. The system can overstate omissions and mishandle some off-topic answers.
 4. **Experimental provenance matters.** The 16-case development result was 16/16 and the 40-case post-fix diagnostic result was 31/40; neither is the final unseen estimate. The final one-time test was 77/96.
 5. **Do not tune against the final test.** Improvements to the model, prompt, corpus or retrieval require a separate future development set and fresh evaluation. UI-only changes do not alter the *historical* result but still require functional tests.

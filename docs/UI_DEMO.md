@@ -35,7 +35,7 @@ A generated label is not guaranteed for each example; model judgments can be wro
 
 ## Evaluation provenance
 
-The historical 96-case experiment measured 77/96 exact assessment agreement (80.2%) with Qwen2.5 7B, checklist prompt and semantic retrieval `k=4`. This is **not** a confidence score for the live UI response. Preliminary citation-support ratings were AI-assisted, not independently expert-verified.
+The historical 96-case experiment measured 77/96 exact assessment agreement (80.2%) with Qwen2.5 7B, checklist prompt and semantic retrieval `k=4`. This is **not** a confidence score for the live UI response. Citation-support ratings were AI-assisted and reviewed by the project author, according to the author's confirmation. They are not independently expert-verified.
 
 ## Run UI tests
 

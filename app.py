@@ -281,4 +281,4 @@ with right:
         st.info("Research prototype: assessments and citation support may be wrong. Do not use as verified or autonomous grading.")
 
 st.markdown('<div class="cl-rule"></div>', unsafe_allow_html=True)
-st.markdown('<p class="cl-footnote">Evaluated Qwen2.5 7B + checklist + semantic RAG configuration: 77/96 exact assessment agreement (80.2%) on project-authored cases. This is a historical research result, not a confidence score for any particular answer. Source support was only provisionally AI-reviewed.</p>', unsafe_allow_html=True)
+st.markdown('<p class="cl-footnote">Evaluated Qwen2.5 7B + checklist + semantic RAG configuration: 77/96 exact assessment agreement (80.2%) on project-authored cases. This is a historical research result, not a confidence score for any particular answer. Source support was evaluated with AI-assisted author review; no independent rater agreement was measured.</p>', unsafe_allow_html=True)
