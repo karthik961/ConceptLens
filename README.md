@@ -14,11 +14,12 @@ Built for **CS 678** using a retrieval-augmented generation (RAG) pipeline. **It
 | Incorrect-answer agreement | 95.8% (23/24) | Category-level agreement |
 | Off-topic agreement | 70.8% (17/24) | Category-level agreement |
 | Abstentions | 4/96 | `cannot_assess` predictions |
-| **Fully supported citations** | **69.3% (52/75)** | Author-reviewed human evaluation; not independently rated |
+| **Fully supported citations** | **69.3% (52/75)** | Human qualitative evaluation; single reviewer |
+| **Fully sound factual feedback** | **75.0% (72/96)** | Human qualitative evaluation of all 96 responses |
 
 The project's aspirational assessment target was 85–90%; **it was not achieved**. The descriptive 95% Wilson interval for assessment agreement is 71.1%–86.9%; the examples are topic-clustered and not independently sampled real student submissions, so this interval does **not** establish real-world accuracy.
 
-The project author confirms that they personally reviewed all 96 saved final feedback outputs and their AI-proposed qualitative annotations, corrected ratings where necessary, and returned the reviewed material. This is **AI-assisted, single-reviewer human evaluation**, not an AI-only audit or a blinded independent evaluation. The archived scored CSV contains 96 factual-feedback ratings and 75 applicable citation-support ratings. The recorded counts are retained; a separately identifiable before/after correction log or independently verified revised scoring file is not available in the repository. See [human evaluation provenance](docs/HUMAN_EVALUATION.md).
+The project author conducted a **complete, case-by-case human qualitative evaluation** of all 96 saved final feedback outputs, examining the feedback and cited passages, reviewing preliminary machine-generated annotations, and correcting ratings where necessary. Human judgment was the final authority. The evaluation involved one human reviewer, not independent blinded reviewers. The archived scored CSV contains 96 factual-feedback ratings and 75 applicable citation-support ratings. The recorded counts are retained; a separately identifiable before/after correction log or independently verified revised scoring file is not available in the repository. See [human evaluation provenance](docs/HUMAN_EVALUATION.md).
 
 Read [the final evaluation and limitations](docs/FINAL_EVALUATION.md) and [the reproducibility guide](docs/REPRODUCIBILITY.md).
 
@@ -96,6 +97,7 @@ For demonstration, use the **Evidence-grounded RAG** mode. `Qwen without retriev
 | `scripts/score_phase3_final.py` | Score downloaded predictions against local gold labels |
 | `eval/phase3_final_report_summary.json` | Observed final label metrics |
 | `docs/FINAL_EVALUATION.md` | Final experimental results, audit, and limitations |
+| `docs/HUMAN_EVALUATION.md` | Human qualitative evaluation procedure, rubrics, results, and limitations |
 | `docs/REPRODUCIBILITY.md` | How to reproduce a **new** run and interpret archived outputs |
 
 ## Run tests
@@ -112,7 +114,7 @@ python -m py_compile app.py
 ## Research limitations
 
 1. **Assessment agreement is not human-verified grading accuracy.** The 96-case test uses project-authored, topic-clustered answers with author-reviewed gold labels. It is not a representative sample of real classroom responses.
-2. **Citation existence is not citation support.** The validator checks citation indices; it cannot determine whether the cited text entails the model's claims. The 69.3% figure is the archived citation-support result from an AI-assisted, author-reviewed qualitative evaluation. Single-reviewer and anchoring biases remain; there is no independent inter-rater agreement measure.
+2. **Citation existence is not citation support.** The validator checks citation indices; it cannot determine whether the cited text entails the model's claims. The 69.3% figure is the archived citation-support result from the human qualitative evaluation. Single-reviewer and anchoring biases remain; there is no independent inter-rater agreement measure.
 3. **False positives and contradictions occur.** In one final case, an Ohm's-law response was labeled `correct` while the explanation contradicted that label. The system can overstate omissions and mishandle some off-topic answers.
 4. **Experimental provenance matters.** The 16-case development result was 16/16 and the 40-case post-fix diagnostic result was 31/40; neither is the final unseen estimate. The final one-time test was 77/96.
 5. **Do not tune against the final test.** Improvements to the model, prompt, corpus or retrieval require a separate future development set and fresh evaluation. UI-only changes do not alter the *historical* result but still require functional tests.
