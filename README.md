@@ -14,7 +14,7 @@ Built for **CS 678** using a retrieval-augmented generation (RAG) pipeline. **It
 | Incorrect-answer agreement | 95.8% (23/24) | Category-level agreement |
 | Off-topic agreement | 70.8% (17/24) | Category-level agreement |
 | Abstentions | 4/96 | `cannot_assess` predictions |
-| **Fully supported citations** | **69.3% (52/75)** | AI-assisted, author-reviewed human evaluation; not independently rated |
+| **Fully supported citations** | **69.3% (52/75)** | Author-reviewed human evaluation; not independently rated |
 
 The project's aspirational assessment target was 85–90%; **it was not achieved**. The descriptive 95% Wilson interval for assessment agreement is 71.1%–86.9%; the examples are topic-clustered and not independently sampled real student submissions, so this interval does **not** establish real-world accuracy.
 
