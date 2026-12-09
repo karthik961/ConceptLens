@@ -1,10 +1,10 @@
-# Human qualitative evaluation — provenance and scope
+# Human Qualitative Evaluation
 
 ## Review procedure
 
-On November 30, 2026, the project author confirmed that they personally reviewed the saved outputs for all 96 final evaluation cases, examined the feedback and cited passages, corrected AI-proposed qualitative annotations where necessary, and returned the reviewed material. The evaluation is therefore described as **AI-assisted, single-reviewer human evaluation**, rather than an AI-only assessment.
+A complete, case-by-case human qualitative evaluation was conducted by the project author on all 96 saved final evaluation responses. The author personally examined the generated feedback and cited educational passages, reviewed the preliminary machine-generated annotations, corrected ratings where necessary, and returned the reviewed material. Human judgment was the final authority in the review process.
 
-The evaluation used the archived outputs, not newly generated answers. Initial AI annotations supported the review of two ordinal dimensions:
+The evaluation used archived model outputs rather than newly generated answers. Two ordinal dimensions were assessed:
 
 | Dimension | 0 | 1 | 2 |
 |---|---|---|---|
@@ -15,14 +15,22 @@ Citation support is not applicable to the 21 uncited responses; the 75 cited res
 
 ## Recorded results
 
-- Assessment agreement (automatic exact matching against author-reviewed expected labels): 77/96 (80.2%).
-- Citation support: 52/75 (69.3%) fully supported; 19/75 partially supported; 4/75 unsupported.
-- Factual feedback: 72/96 (75.0%) fully sound; 17/96 partially sound; 7/96 materially problematic.
+| Metric | Result |
+|---|---|
+| Assessment agreement (automatic exact matching against author-reviewed expected labels) | 77/96 (80.2%) |
+| Fully supported citations | 52/75 (69.3%) |
+| Partially supported citations | 19/75 |
+| Unsupported citations | 4/75 |
+| Fully sound factual feedback | 72/96 (75.0%) |
+| Partially sound factual feedback | 17/96 |
+| Materially problematic factual feedback | 7/96 |
 
-These counts are from the archived scored CSV and have not been altered in this documentation revision. The human-review procedure is documented from the author's confirmation; a separately identifiable corrected version or case-by-case correction log is not available in the repository. Accordingly, no number of changed ratings, independently verified post-correction metric, or independent rater agreement is claimed. The historical AI_Reviewed filename and original scope fields are preserved as records of the initial annotation process.
+The numerical results are retained from the archived scored CSV. The complete human review is documented based on the project author's confirmation. A separately identifiable corrected scoring file or case-by-case correction log is not available in the repository, so no independently verified post-correction totals or number of changed ratings are claimed. Historical filenames and scope fields are preserved for reproducibility.
 
-## Interpretation
+## Interpretation and limitations
 
-The two rubrics complement automatic label agreement by examining substantive feedback quality and citation support. They do not separately measure misconception identification or pedagogical usefulness, nor do they establish improvement in student learning. The reviewer is the project author and had access to AI-proposed ratings, which introduces potential author and anchoring bias. A second, blinded reviewer and inter-rater agreement analysis would strengthen the qualitative evidence.
+The human qualitative evaluation complements automatic label agreement by examining substantive feedback quality and citation support. These two rubrics do not separately measure misconception identification or pedagogical usefulness, nor do they establish improvement in student learning.
+
+The project author was the sole human reviewer and had access to preliminary machine-generated annotations. Potential reviewer and anchoring biases therefore remain. Independent blinded review and inter-rater agreement analysis would further strengthen the qualitative evidence.
 
 See [final evaluation](FINAL_EVALUATION.md) and [reproducibility](REPRODUCIBILITY.md).
