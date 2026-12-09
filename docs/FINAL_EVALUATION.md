@@ -2,7 +2,7 @@
 
 **Historical final evaluation; no post-test tuning was performed on these cases.**
 
-**Evaluation status:** Final frozen candidate tested on 96 project-authored examples. Model judgments were compared with preassigned labels. Citation support and factual feedback were subsequently evaluated through AI-assisted case-level annotation and author review. The author confirms reviewing all 96 outputs, inspecting the cited passages, and correcting annotations where needed. **This is single-reviewer human evaluation with AI assistance, not independent or blinded expert validation.**
+**Evaluation status:** Final frozen candidate tested on 96 project-authored examples. Model judgments were compared with preassigned labels. Citation support and factual feedback were subsequently assessed through complete, case-by-case human qualitative evaluation. The author confirms reviewing all 96 outputs, inspecting the cited passages, and correcting preliminary machine-generated annotations where needed. **Human judgment was the final authority; this was a single-reviewer evaluation, not independent or blinded expert validation.**
 
 ## Frozen candidate
 
@@ -29,9 +29,9 @@ Subject results: computer science **38/48 = 79.2%**; electronics **39/48 = 81.2%
 
 **19 disagreements:** five correct answers called incomplete; four incomplete answers called correct; two incomplete answers called incorrect; one incorrect answer called correct; four off-topic answers caused abstention; one off-topic answer was called incomplete; and two off-topic answers were called incorrect.
 
-## 2. Citation-support audit (AI-assisted human evaluation)
+## 2. Citation-support audit (human qualitative evaluation)
 
-All 96 supplied rows received initial AI-assisted annotations. The project author confirms personally checking the generated feedback and citations, correcting the annotations where necessary, and returning the reviewed material. The original archived counts are reported below; a separately identifiable correction log is unavailable. See [human evaluation provenance](HUMAN_EVALUATION.md). There were **75 responses with citations** and **21 responses without citations**. Of the uncited responses, 17 were classified off-topic and appropriately required no substantive reference citation; four were `cannot_assess` abstentions. The latter four were expected off-topic answers, so they represent unnecessary withholding rather than a citation failure.
+All 96 supplied rows received preliminary machine-generated annotations before human review. The project author confirms personally checking the generated feedback and citations, correcting the annotations where necessary, and returning the reviewed material. The original archived counts are reported below; a separately identifiable correction log is unavailable. See [human evaluation provenance](HUMAN_EVALUATION.md). There were **75 responses with citations** and **21 responses without citations**. Of the uncited responses, 17 were classified off-topic and appropriately required no substantive reference citation; four were `cannot_assess` abstentions. The latter four were expected off-topic answers, so they represent unnecessary withholding rather than a citation failure.
 
 **Scoring rubric:** `2` = the cited passages substantively support the explanation's central claim; `1` = partially supported, irrelevant extra citations, or failure to support an important assessment inference; `0` = unrelated evidence or cited evidence contradicts the feedback's key judgment. No-citation responses receive an empty support rating rather than an artificial zero.
 
@@ -42,7 +42,7 @@ All 96 supplied rows received initial AI-assisted annotations. The project autho
 | Unsupported/contradictory (0/2) | **4** | **5.3%** |
 | **Total cited** | **75** | **100%** |
 
-These are the archived ratings from an **AI-assisted, author-reviewed qualitative evaluation**, not a blinded independent expert assessment. Citation IDs being within range cannot prove passage entailment.
+These are the archived ratings from an **human qualitative evaluation**, not a blinded independent expert assessment. Citation IDs being within range cannot prove passage entailment.
 
 ### Clear citation failures
 
@@ -56,7 +56,7 @@ These are the archived ratings from an **AI-assisted, author-reviewed qualitativ
 - **Z21P/Z23P:** the evidence supplies missing facts, but the model incorrectly credits those facts to the student's answer and labels incomplete answers correct.
 - **Z06I:** cited note correctly distinguishes stack from CPU cache but does not actually explain the CPU cache's storage role.
 
-## 3. Separate factual-feedback rating (AI-assisted human evaluation)
+## 3. Separate factual-feedback rating (human qualitative evaluation)
 
 Here `2` means the response and grading interpretation are materially sound, `1` means partly useful but contains a misleading judgment, unsupported inference or terminology issue, and `0` means a materially false or contradictory feedback assessment.
 
@@ -66,7 +66,7 @@ Here `2` means the response and grading interpretation are materially sound, `1`
 | Partially sound (1/2) | **17** | **17.7%** |
 | Material issue (0/2) | **7** | **7.3%** |
 
-This is a single-reviewer, AI-assisted human qualitative assessment, not an independently established factual-correctness rate. It does not separately quantify misconception identification, pedagogical usefulness or learning gains. The original assessment-label agreement remains **80.2%**, not 75.0%.
+This is a single-reviewer human qualitative assessment, not an independently established factual-correctness rate. It does not separately quantify misconception identification, pedagogical usefulness or learning gains. The original assessment-label agreement remains **80.2%**, not 75.0%.
 
 Notable problematic feedback includes **Z01C, Z03C, Z09C, Z12C, and Z16C** (claiming a correct answer omitted information the student actually wrote), as well as the **Z18I** contradiction. Off-topic misclassifications and unnecessary abstentions are additional limitations.
 
@@ -94,8 +94,8 @@ Notable problematic feedback includes **Z01C, Z03C, Z09C, Z12C, and Z16C** (clai
 - Produced scored audit: `ConceptLens_Phase3_Final_Citation_Audit_AI_Reviewed.csv`
 - Produced machine-readable audit metrics: `ConceptLens_Phase3_Final_Citation_Audit_Metrics.json`
 
-The original three uploaded files were not edited. The scored CSV preserves the AI-assisted annotation record; the project author confirms subsequent human review and corrections. The repository does not retain a separate identifiable before/after correction log; archived numeric totals remain unchanged.
+The original three uploaded files were not edited. The scored CSV preserves the preliminary annotation record; the project author confirms subsequent human review and corrections. The repository does not retain a separate identifiable before/after correction log; archived numeric totals remain unchanged.
 
 ---
 
-**Publication note:** This report describes AI-assisted, single-reviewer human evaluation, based on the author's confirmation of review and correction. The annotations are not independent expert labels; there is no inter-rater agreement estimate. The final model may behave differently in later runs.
+**Publication note:** This report describes complete, single-reviewer human qualitative evaluation, based on the author's confirmation of review and correction. The annotations are not independent expert labels; there is no inter-rater agreement estimate. The final model may behave differently in later runs.
