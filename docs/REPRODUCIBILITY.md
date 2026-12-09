@@ -72,7 +72,7 @@ The detailed original runbook is in the separately distributed Phase 3 evaluatio
 - `eval/phase3_final_report_summary.json` — exact label agreement, per-group counts, confusion matrix and descriptive interval.
 - `eval/phase3_final_report_case_results.csv` — predictions vs expected labels and per-case rationale.
 - `eval/phase3_final_report_citation_audit.csv` — model explanations and cited source text; numeric audit fields originally unfilled.
-- `eval/ConceptLens_Phase3_Final_Citation_Audit_AI_Reviewed.csv` — archived AI-assisted case-by-case factual and citation ratings, subsequently reviewed by the author according to the author's confirmation. The original filename and scope metadata are retained for provenance.
+- `eval/ConceptLens_Phase3_Final_Citation_Audit_AI_Reviewed.csv` — archived case-by-case factual and citation ratings; the author confirms complete human qualitative evaluation, including review and correction of preliminary machine-generated annotations. The original filename and scope metadata are retained for provenance.
 - `docs/FINAL_EVALUATION.md` — summarized results and known errors.
 
 See [human evaluation provenance](HUMAN_EVALUATION.md) for the review procedure and the limits of the archived correction history. The 96 example questions are clustered by concept families; the Wilson interval treats cases as though independent and is **descriptive only**. This work does not have an independently sampled real-student benchmark or a blinded second expert rater.
